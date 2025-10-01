@@ -1,0 +1,42 @@
+{
+    "tripName": "Istanbul Trip",
+    "name": "Oznur Kaya",
+    "contact": [
+        {
+            "email": "oznur1459@hotmail.com",
+            "phone": "314-555-555"
+        }
+    ],
+    "destinations": [
+        {
+            "location": "Istanbul",
+            "arrivalDate": "2026-10-03",
+            "departureDate": "2026-10-05",
+            "activities": [
+                {
+                    "activity": "Sightseeing",
+                    "time": "10:00AM"
+                },
+                {
+                    "activity": "Going to Museums",
+                    "time": "12:00AM"
+                }
+            ]
+        },
+        {
+            "location": "Prague",
+            "arrivalDate": "2026-11-03",
+            "departureDate": "2026-11-05",
+            "activities": [
+                {
+                    "activity": "Going to historic places",
+                    "time": "10:00AM"
+                },
+                {
+                "activity": "Going to concert",
+                "time": "10:00PM"
+            }
+        ]
+    }
+]
+}
